@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Методичні матеріали — Лабораторія Кафедри</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo-area" href="index.html">
+                <span class="logo-icon">🔬</span>
+                <span class="logo-text">Lab<span class="text-accent">Dep</span></span>
+            </a>
+            <button class="menu-toggle" aria-label="Відкрити меню">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Про сайт</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#gallery">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">Новини</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipment.html">Обладнання та ПЗ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">Розклад і Запис</a></li>
+                    <li class="nav-item"><a class="nav-link" href="materials.html">Методичні матеріали</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projects.html">Проєкти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container content-wrapper my-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-dark">Методичне забезпечення</h1>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Завантажуйте актуальні інструкції до лабораторних робіт, навчальні посібники та шаблони оформлення звітів для дисциплін кафедри.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-8">
+                <h2 class="h4 fw-bold mb-4 text-primary">📚 Електронний репозиторій дисциплін</h2>
+                
+                <div id="materials-accordion">
+                    
+                    <h3>🌐 Веб-програмування та веб-дизайн</h3>
+                    <div>
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Лабораторна робота №1: Основи розмітки HTML5</div>
+                                <span class="badge bg-primary rounded-pill">PDF (1.2 MB)</span>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Лабораторна робота №2: Стилізація за допомогою CSS3, Flexbox та Grid</div>
+                                <span class="badge bg-primary rounded-pill">PDF (2.4 MB)</span>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Лабораторна робота №3: Інтерактивність на базі jQuery та jQuery UI</div>
+                                <span class="badge bg-primary rounded-pill">PDF (1.8 MB)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <h3>🖥️ Комп'ютерні мережі та адміністрування</h3>
+                    <div>
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Методичні вказівки до проектування мереж у Cisco Packet Tracer</div>
+                                <span class="badge bg-primary rounded-pill">PDF (3.1 MB)</span>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Робочий зошит: Статична та динамічна маршрутизація</div>
+                                <span class="badge bg-primary rounded-pill">DOCX (850 KB)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <h3>🔧 Об'єктно-орієнтоване програмування</h3>
+                    <div>
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Курс лекцій: Паттерни проектування ПЗ</div>
+                                <span class="badge bg-primary rounded-pill">PDF (4.5 MB)</span>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Комплекс практичних завдань з С# / С++</div>
+                                <span class="badge bg-primary rounded-pill">PDF (2.1 MB)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <h3>☁️ Хмарні технології та DevOps</h3>
+                    <div>
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Керівництво користувача: Контейнеризація у Docker</div>
+                                <span class="badge bg-primary rounded-pill">PDF (1.9 MB)</span>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                <div>📄 Лабораторний практикум: Робота з хмарами AWS та Google Cloud</div>
+                                <span class="badge bg-primary rounded-pill">PDF (3.7 MB)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h2 class="h4 fw-bold mb-4 text-primary">📌 Загальні документи</h2>
+                
+                <div class="card shadow-sm border-0 bg-light p-3 mb-4">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-3">🖨️ Оформлення звітів</h5>
+                        <p class="text-muted small">Завантажте єдиний затверджений стандарт та титульну сторінку для лабораторних робіт.</p>
+                        <a href="#" class="btn btn-outline-dark btn-sm w-100 fw-bold">Завантажити шаблон (.DOCX)</a>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 border-start border-4 border-warning bg-white p-3">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2 text-warning-dark">⚠️ Техніка безпеки</h5>
+                        <p class="text-muted small mb-0">Обов'язкова інструкція з правил безпечної поведінки в лабораторії кафедри при роботі з електрообладнанням та ЕОМ.</p>
+                        <hr>
+                        <a href="#" class="btn btn-warning btn-sm w-100 fw-bold text-dark">Читати інструкцію</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-2 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Всі права захищені | Навчальна лабораторія кафедри ЗВО</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

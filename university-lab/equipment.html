@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обладнання та ПЗ — Лабораторія Кафедри</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo-area" href="index.html">
+                <span class="logo-icon">🔬</span>
+                <span class="logo-text">Lab<span class="text-accent">Dep</span></span>
+            </a>
+            <button class="menu-toggle" aria-label="Відкрити меню">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Про сайт</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#gallery">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">Новини</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipment.html">Обладнання та ПЗ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">Розклад і Запис</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="materials.html">Методичні матеріали</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-dark">Матеріально-технічна база</h1>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Лабораторія забезпечує студентів та дослідників усім необхідним інструментарієм для виконання практичних робіт, проектування та тестування програмних систем.
+            </p>
+        </div>
+
+        <div class="filter-controls mb-4">
+            <button class="filter-btn active" data-filter="all">Все разом</button>
+            <button class="filter-btn" data-filter="hardware">🖥️ Апаратне забезпечення</button>
+            <button class="filter-btn" data-filter="software">💾 Програмне забезпечення</button>
+        </div>
+
+        <div class="equipment-grid" id="equipment-catalog">
+            
+            <div class="catalog-item hardware">
+                <div class="catalog-card">
+                    <div class="card-badge bg-primary">Комп'ютерні запчастини</div>
+                    <div class="card-content">
+                        <h3>Робочі станції Dell Precision</h3>
+                        <p class="specs">Intel Core i7 / 32GB RAM / RTX 4060 Ti</p>
+                        <p class="desc">Призначені для важких обчислень, 3D-моделювання, розробки ПЗ та тренування базових моделей ШІ.</p>
+                        <span class="count">Кількість: 15 шт.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalog-item software">
+                <div class="catalog-card">
+                    <div class="card-badge bg-success">Софт</div>
+                    <div class="card-content">
+                        <h3>MATLAB & Simulink</h3>
+                        <p class="specs">Академічна ліцензія Campus-Wide</p>
+                        <p class="desc">Середовище технічних обчислень для аналізу даних, візуалізації, математичного моделювання та симуляцій.</p>
+                        <span class="count">Версія: 2026a</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalog-item hardware">
+                <div class="catalog-card">
+                    <div class="card-badge bg-primary">Залізо</div>
+                    <div class="card-content">
+                        <h3>3D-принтер Ultimaker S5</h3>
+                        <p class="specs">FDM друк, область 330х240х300 мм</p>
+                        <p class="desc">Використовується для прототипування корпусів пристроїв, робототехнічних деталей та інженерних макетів.</p>
+                        <span class="count">Кількість: 2 шт.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalog-item software">
+                <div class="catalog-card">
+                    <div class="card-badge bg-success">Софт</div>
+                    <div class="card-content">
+                        <h3>Docker Desktop & K8s</h3>
+                        <p class="specs">Open Source інструменти</p>
+                        <p class="desc">Платформи контейнеризації та оркестрації, що використовуються у лабораторних роботах з хмарних технологій та DevOps.</p>
+                        <span class="count">Предустановлено</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalog-item hardware">
+                <div class="catalog-card">
+                    <div class="card-badge bg-primary">Залізо</div>
+                    <div class="card-content">
+                        <h3>Осцилографи Rigol DS1102Z-E</h3>
+                        <p class="specs">2 канали, смуга 100 МГц</p>
+                        <p class="desc">Цифрові прилади для аналізу сигналів, тестування розроблених мікросхем та налагодження мікроконтролерів.</p>
+                        <span class="count">Кількість: 8 шт.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalog-item software">
+                <div class="catalog-card">
+                    <div class="card-badge bg-success">Софт</div>
+                    <div class="card-content">
+                        <h3>Cisco Packet Tracer</h3>
+                        <p class="specs">Офіційне ПЗ академії Cisco</p>
+                        <p class="desc">Програма симуляції комп'ютерних мереж для практичного вивчення маршрутизації, комутації та мережевої безпеки.</p>
+                        <span class="count">Версія: 8.3</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-2 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Всі права захищені | Навчальна лабораторія кафедри ЗВО</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

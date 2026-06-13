@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наукові проєкти — Лабораторія Кафедри</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo-area" href="index.html">
+                <span class="logo-icon">🔬</span>
+                <span class="logo-text">Lab<span class="text-accent">Dep</span></span>
+            </a>
+            <button class="menu-toggle" aria-label="Відкрити меню">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Про сайт</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#gallery">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">Новини</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipment.html">Обладнання та ПЗ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">Розклад і Запис</a></li>
+                    <li class="nav-item"><a class="nav-link" href="materials.html">Методичні матеріали</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projects.html">Проєкти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container content-wrapper my-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-dark">Науково-дослідна діяльність</h1>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Ознайомтеся з інноваційними розробками, R&D проєктами та стартапами, які створюються студентами та молодими вченими безпосередньо на базі нашої лабораторії.
+            </p>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-6">
+                <div class="input-group search-box shadow-sm">
+                    <span class="input-group-text bg-white border-end-0">🔍</span>
+                    <input type="text" id="project-search" class="form-control border-start-0" placeholder="Введіть ключове слово для пошуку проєкту (напр. IoT, ШІ)...">
+                </div>
+                <div id="search-count" class="text-muted small mt-2 ps-2"></div>
+            </div>
+        </div>
+
+        <div class="row g-4" id="projects-container">
+            
+            <div class="col-md-4 project-card-holder">
+                <div class="card h-100 project-custom-card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="project-tag tag-ai">Штучний інтелект</div>
+                        <h3 class="h5 fw-bold card-title mt-3">Система моніторингу завантаженості лабораторій на базі Computer Vision</h3>
+                        <p class="card-text text-muted small mt-2">
+                            Проєкт використовує згорткові нейромережі (CNN) для аналізу відеопотоку з камер та автоматичного підрахунку вільних робочих місць у режимі реального часу.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+                        <hr class="mt-0 mb-3">
+                        <span class="d-block small text-secondary"><strong>Керівник:</strong> наук. гурток кафедри</span>
+                        <span class="d-block small text-secondary"><strong>Статус:</strong> Тестування MVP</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 project-card-holder">
+                <div class="card h-100 project-custom-card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="project-tag tag-iot"> (IoT)</div>
+                        <h3 class="h5 fw-bold card-title mt-3">Розумна метеостанція для автоматизації мікроклімату ЗВО</h3>
+                        <p class="card-text text-muted small mt-2">
+                            Розробка енергоефективного комплексу датчиків на базі ESP32 та протоколу MQTT для контролю температури, вологості та рівня CO2 в аудиторіях кафедри.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+                        <hr class="mt-0 mb-3">
+                        <span class="d-block small text-secondary"><strong>Розробник:</strong> наук. гурток кафедри</span>
+                        <span class="d-block small text-secondary"><strong>Статус:</strong> Впроваджено</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 project-card-holder">
+                <div class="card h-100 project-custom-card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="project-tag tag-web">Веб-технології</div>
+                        <h3 class="h5 fw-bold card-title mt-3">Хмарна SaaS-платформа для електронного репозиторію кафедр</h3>
+                        <p class="card-text text-muted small mt-2">
+                            Створення розподіленої веб-системи оптимізації доступу до методичних матеріалів та інструкцій із використанням технологій контейнеризації Docker.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+                        <hr class="mt-0 mb-3">
+                        <span class="d-block small text-secondary"><strong>Керівник:</strong> наук. гурток кафедри</span>
+                        <span class="d-block small text-secondary"><strong>Статус:</strong> У розробці</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 project-card-holder">
+                <div class="card h-100 project-custom-card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="project-tag tag-robot">Робототехніка</div>
+                        <h3 class="h5 fw-bold card-title mt-3">Автономний колісний робот-картограф для закритих приміщень</h3>
+                        <p class="card-text text-muted small mt-2">
+                            Проєктування шасі, друк деталей на лабораторному 3D-принтері та програмування алгоритмів лідарної навігації (SLAM) для побудови планів поверхів корпусу.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+                        <hr class="mt-0 mb-3">
+                        <span class="d-block small text-secondary"><strong>Розробник:</strong> наук. гурток кафедри</span>
+                        <span class="d-block small text-secondary"><strong>Статус:</strong> Збирання прототипу</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 project-card-holder">
+                <div class="card h-100 project-custom-card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="project-tag tag-ai">Штучний інтелект</div>
+                        <h3 class="h5 fw-bold card-title mt-3">Генеративна нейромережева модель-асистент для студентів</h3>
+                        <p class="card-text text-muted small mt-2">
+                            Тонке налаштування (Fine-T)

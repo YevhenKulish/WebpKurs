@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Розклад та Запис — Лабораторія Кафедри</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo-area" href="index.html">
+                <span class="logo-icon">🔬</span>
+                <span class="logo-text">Lab<span class="text-accent">Dep</span></span>
+            </a>
+            <button class="menu-toggle" aria-label="Відкрити меню">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Про сайт</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#gallery">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">Новини</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipment.html">Обладнання та ПЗ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">Розклад і Запис</a></li>
+                    <li class="nav-item"><a class="nav-link" href="materials.html">Методичні матеріали</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projects.html">Проєкти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-dark">Розклад роботи та Онлайн-запис</h1>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Перегляньте поточну завантаженість лабораторії кафедри та забронюйте індивідуальний час для роботи над науковими проєктами чи курсовими роботами.
+            </p>
+        </div>
+
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <h2 class="h4 fw-bold mb-3 text-primary">📅 Поточний тижневий розклад</h2>
+                <div class="table-responsive shadow-sm rounded border">
+                    <table class="table table-hover align-middle mb-0 text-center">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>День</th>
+                                <th>Час</th>
+                                <th>Дисципліна / Подія</th>
+                                <th>Статус</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold">Понеділок</td>
+                                <td>08:30 – 11:40</td>
+                                <td>Лаб. роботи: Комп'ютерні мережі</td>
+                                <td><span class="badge bg-danger">Зайнято</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">Вівторок</td>
+                                <td>12:10 – 15:20</td>
+                                <td>Практика: Веб-дизайн та програмування</td>
+                                <td><span class="badge bg-danger">Зайнято</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">Середа</td>
+                                <td>10:00 – 16:00</td>
+                                <td>Самостійна робота студентів / Консультації</td>
+                                <td><span class="badge bg-success">Вільний доступ</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">Четвер</td>
+                                <td>08:30 – 11:40</td>
+                                <td>Лаб. роботи: Об'єктно-орієнтоване прогр.</td>
+                                <td><span class="badge bg-danger">Зайнято</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">П'ятниця</td>
+                                <td>13:30 – 17:00</td>
+                                <td>Науковий гурток кафедри / Прототипування</td>
+                                <td><span class="badge bg-warning text-dark">За записом</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="booking-card p-4 border rounded shadow-sm bg-white">
+                    <h2 class="h4 fw-bold mb-4 text-primary text-center">✍️ Форма бронювання місця</h2>
+                    
+                    <form id="lab-booking-form">
+                        <div class="mb-3">
+                            <label for="studentName" class="form-label fw-semibold">Ваше ПІБ:</label>
+                            <input type="text" class="form-control" id="studentName" placeholder="ПІБ" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="studentGroup" class="form-label fw-semibold">Академічна група:</label>
+                            <input type="text" class="form-control" id="studentGroup" placeholder="№Групи" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="bookingPurpose" class="form-label fw-semibold">Мета відвідування:</label>
+                            <select class="form-select" id="bookingPurpose" required>
+                                <option value="" selected disabled>Оберіть варіант...</option>
+                                <option value="курсова">Робота над курсовою роботою</option>
+                                <option value="3д-друк">3D-прототипування та друк</option>
+                                <option value="дослідження">Наукові експерименти та дослідження</option>
+                                <option value="консультація">Консультація з викладачем</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="bookingDate" class="form-label fw-semibold">Оберіть дату відвідування:</label>
+                            <div class="input-group">
+                                <span class="input-group-text">📅</span>
+                                <input type="text" class="form-control" id="bookingDate" placeholder="Натисніть для вибору..." readonly required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 fw-bold py-2 mt-2">Надіслати заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title fw-bold">🎉 Заявку успішно прийнято!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <div class="mb-3 text-success" style="font-size: 3.5rem;">✅</div>
+                    <p class="fs-5 mb-1"><strong id="modalStudentName"></strong>, Ваше місце заброньовано!</p>
+                    <p class="text-muted">Дата відвідування: <span id="modalBookingDate" class="fw-bold text-dark"></span></p>
+                    <p class="small text-muted mb-0">Підтвердження та деталі розкладу надіслано на внутрішню пошту старости вашої групи.</p>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-secondary px-4" data-bs-dismiss="modal">Чудово</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-4 pb-2 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Всі права захищені | Навчальна лабораторія кафедри ЗВО</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

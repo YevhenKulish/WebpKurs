@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Навчальна лабораторія кафедри ЗВО</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-container">
+        <a class="logo-area" href="#">
+            <span class="logo-icon">🔬</span>
+            <span class="logo-text">Lab<span class="text-accent">Dep</span></span>
+        </a>
+        
+        <button class="menu-toggle" aria-label="Відкрити меню">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="nav-menu">
+            <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Про сайт</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#gallery">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">Новини</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipment.html">Обладнання та ПЗ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">Розклад і Запис</a></li>
+                    <li class="nav-item"><a class="nav-link" href="materials.html">Методичні матеріали</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projects.html">Проєкти</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section id="hero-slider" class="carousel slide hero-section" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#hero-slider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#hero-slider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#hero-slider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active" style="background-image: url('images/slide_equipment.jpeg');">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                <h5 class="fw-bold">Сучасне обладнання</h5>
+                <p>Наша лабораторія оснащена за останніми стандартами технологій.</p>
+            </div>
+        </div>
+        <div class="carousel-item" style="background-image: url('images/slide_practice.png');">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                <h5 class="fw-bold">Практичні заняття</h5>
+                <p>Студенти здобувають реальний досвід під час лабораторних робіт.</p>
+            </div>
+        </div>
+        <div class="carousel-item" style="background-image: url('images/slide_research.jpg');">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                <h5 class="fw-bold">Наукові дослідження</h5>
+                <p>Простір для створення нових ідей та наукових відкриттів.</p>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#hero-slider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Попередній</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#hero-slider" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Наступний</span>
+    </button>
+</section>
+
+    <main class="container my-5">
+        
+<section id="about" class="mb-5 section-padding">
+    <h2 class="text-center mb-4 section-title">Про навчальну лабораторію</h2>
+    <div class="about-flex-container">
+        <div class="about-text">
+            <p>Навчальна лабораторія кафедри є базою для підготовки висококваліфікованих спеціалістів. Тут проводяться практичні, лабораторні та науково-дослідні роботи студентів та аспірантів.</p>
+            <p>Основна мета функціонування лабораторії — інтеграція теоретичних знань у практичні навички, опанування сучасного інструментарію та проведення експериментів у сфері новітніх технологій.</p>
+        </div>
+        <div class="about-image">
+            <img src="images/about_lab.jpg" alt="Навчальна лабораторія кафедри" class="img-fluid rounded shadow lab-main-img">
+        </div>
+    </div>
+</section>
+
+        <hr>
+
+       <section id="gallery" class="my-5 section-padding">
+    <h2 class="text-center mb-4 section-title">Галерея лабораторії</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="images/1.jpeg" alt="Комп'ютерний клас кафедри">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517055729445-fa7d27394b48?auto=format&fit=crop&w=500&q=80" alt="Розробка мікросхем та електроніки">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=500&q=80" alt="Лабораторні вимірювальні стенди">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=500&q=80" alt="Серверна кімната лабораторії">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=500&q=80" alt="Програмні комплекси та моделювання">
+        </div>
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=500&q=80" alt="Командна робота студентів">
+        </div>
+    </div>
+</section>
+
+        <hr>
+
+        <section id="news" class="my-5 section-padding">
+            <h2 class="text-center mb-4 section-title">10 Головних новин порталу</h2>
+            <div id="news-container" class="news-grid">
+                </div>
+        </section>
+
+        <hr>
+
+        <section id="contacts" class="my-5 section-padding">
+            <h2 class="text-center mb-4 section-title">Контакти</h2>
+            <div class="row g-4">
+                <div class="col-md-5 d-flex flex-column justify-content-center">
+                    <div class="p-3 border rounded bg-light shadow-sm">
+                        <h5>📍 Адреса:</h5>
+                        <p>вул. Університетська, 1, ауд. 305, м. Київ, Україна</p>
+                        <h5>📞 Телефон:</h5>
+                        <p>+38 (044) 123-45-67</p>
+                        <h5>✉️ Електронна пошта:</h5>
+                        <p>lab_dep@university.edu.ua</p>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="map-responsive shadow rounded">
+                        <iframe src="https://www.google.com/maps/embed?pb=!11m18!1m12!1m3!1d2540.619001397442!2d30.510344476918805!3d50.448118087342084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ceff5133617f%3A0x67dd626bfba6285a!2z0JrQuNGX0LLRgdGM0LrQuNC5INC90LDRhtGW0L7QvdCw0LvRjNC90LjQuSDRg9C90ZbQstC10YDRgdC40YLQtdGCINGW0LzQtdC90ZYg0KLQsNGA0LDRgdCwINCo0LXQstGH0LXQvdC60LA!5e0!3m2!1suk!2sua!4v1710000000000!5m2!1suk!2sua" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+                <div class="col-md-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-primary">Лабораторія Кафедри</h5>
+                    <p>Простір інновацій, досліджень та професійного зростання майбутніх фахівців.</p>
+                </div>
+                <div class="col-md-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-primary">Навігація</h5>
+                    <p><a href="#about" class="text-white text-decoration-none footer-link">Про сайт</a></p>
+                    <p><a href="#gallery" class="text-white text-decoration-none footer-link">Галерея</a></p>
+                    <p><a href="#news" class="text-white text-decoration-none footer-link">Новини</a></p>
+                    <p><a href="#contacts" class="text-white text-decoration-none footer-link">Контакти</a></p>
+                </div>
+                <div class="col-md-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-primary">Контакти</h5>
+                    <p>📍 м. Київ, вул. Університетська, 1</p>
+                    <p>✉️ lab_dep@university.edu.ua</p>
+                </div>
+            </div>
+            <hr class="mb-3">
+            <div class="row align-items-center">
+                <div class="col-md-12 text-center">
+                    <p class="mb-0">© 2026 Всі права захищені | Курсова робота</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
